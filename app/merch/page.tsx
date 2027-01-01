@@ -61,7 +61,7 @@ export default function MerchPage() {
           <div className="p-6 text-center">
 
             <h2 className="mb-3 text-2xl font-bold uppercase">
-              Orgivm Hot Sauce
+              Orgivm VI Hot Sauce
             </h2>
 
             <p className="mb-4 text-gray-400">
